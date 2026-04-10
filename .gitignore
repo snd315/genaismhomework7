@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+
+# Per-run project JSON stays tracked; ignore generated media only.
+projects/**/audio/*
+projects/**/slide_images/*
+projects/**/segments/*
+projects/**/*.mp4

@@ -1,0 +1,37 @@
+{
+  "thesis": "A hierarchical, agentic workflow that writes and exchanges structured JSON artifacts enables LLMs to generate coherent long-form screenplays more reliably than one-shot prompting, and the same architecture generalizes to other document types.",
+  "scope": "Motivation for multi-stage generation; screenplay hierarchy (premise→arc→sequences→scenes); design and schemas of agents and JSON artifacts; orchestration for local/global coherence; enhancement agents; hands-on build of the Awesome-O pipeline and adaptation to non-screenplay documents.",
+  "learning_objectives": [
+    "Diagnose why one-shot long-form generation fails (lost-in-the-middle, context drift).",
+    "Map screenplay structure to an agentic pipeline with clear stage boundaries.",
+    "Implement Premise, Arc, Sequence, and Scene agents that read/write premise.json, arc.json, sequence.json, and scenes.json.",
+    "Pass global and local context across stages to preserve coherence.",
+    "Add enhancement agents to revise premise, arc, sequences, and scenes without breaking schema.",
+    "Evaluate outputs for narrative goals, beats, and transitions; iterate for creativity and clarity.",
+    "Generalize the flow to another document type by modifying prompts and schemas.",
+    "Complete a short screenplay using the pipeline as an assignment deliverable."
+  ],
+  "target_audience": "Graduate students and practitioners in AI/product/creative tech (e.g., Generative AI and Social Media course) with basic coding skills who want to build agentic LLM workflows for long-form content.",
+  "prerequisites": [
+    "Basic Python/CLI or notebook workflow proficiency.",
+    "Working knowledge of LLM prompting and context windows.",
+    "Familiarity with JSON schemas and data validation.",
+    "Introductory narrative structure (premise, acts/arc, sequences, scenes)."
+  ],
+  "central_questions": [
+    "How can LLMs maintain global coherence while writing long documents?",
+    "What information must each stage capture and pass forward to the next?",
+    "How should JSON schemas be structured to serve as reliable contracts between agents?",
+    "Where should human-in-the-loop chat occur versus automated generation?",
+    "How do enhancement agents improve quality without causing schema or story drift?",
+    "How can the same hierarchical architecture be adapted to books, podcasts, lectures, and business plans?"
+  ],
+  "key_takeaways": [
+    "Staged, hierarchical generation outperforms one-shot for long-form coherence.",
+    "Clear agent roles and JSON artifacts (premise.json, arc.json, sequence.json, scenes.json) act as shared memory and interfaces.",
+    "Sequences and scenes combine global context (premise/arc) with immediate history to keep focus and continuity.",
+    "Enhancement agents provide targeted rewrites to raise quality and creativity while preserving structure.",
+    "The architecture generalizes by swapping prompts and adjusting schemas for new document types.",
+    "Assignment deliverables: generate all four artifacts for a short screenplay, apply enhancement passes, and adapt the system to one non-screenplay format."
+  ]
+}

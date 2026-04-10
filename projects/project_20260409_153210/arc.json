@@ -1,0 +1,102 @@
+{
+  "overall_flow_summary": "The lecture moves from a playful hook and a clear articulation of why one-shot long-form generation fails, into a staged, hierarchical solution that maps screenplay structure to an agentic pipeline with JSON artifacts as contracts. Each stage is introduced conceptually, then grounded with concrete schema-backed examples (premise.json → arc.json → sequence.json → scenes.json). After establishing the baseline pipeline, enhancement agents show controlled, schema-preserving rewrites for quality and creativity. The session then abstracts the same architecture to other document types and culminates in a hands-on build of the Awesome-O workflow and an adaptation exercise.",
+  "phases": [
+    {
+      "phase_name": "Hook, Stakes, and Problem Framing",
+      "purpose": "Engage the audience, set expectations, and diagnose why naive one-shot approaches break global coherence in long documents.",
+      "slides_covered": [
+        1,
+        2,
+        3
+      ],
+      "how_it_builds_on_prior": "As the opener, it establishes the motivation and central questions: global vs local coherence, lost-in-the-middle, and context drift—creating the need for a structured, multi-stage approach."
+    },
+    {
+      "phase_name": "From Story Hierarchy to Agentic Architecture",
+      "purpose": "Introduce screenplay structure (premise → arc → sequences → scenes) and translate it into an agentic pipeline with explicit JSON artifacts and handoffs.",
+      "slides_covered": [
+        4,
+        5
+      ],
+      "how_it_builds_on_prior": "Directly answers the problem by proposing a staged solution; maps narrative levels to agents and artifacts that will counteract coherence failures identified in Phase 1."
+    },
+    {
+      "phase_name": "Premise Agent and Artifact",
+      "purpose": "Demonstrate the interactive, human-in-the-loop Premise Agent and the resulting premise.json schema that encodes global constraints (logline, conflict, characters, stakes, setting).",
+      "slides_covered": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "how_it_builds_on_prior": "Implements the first contract in the pipeline. The premise becomes shared memory that will guide all downstream drafting, anchoring the story’s global intent."
+    },
+    {
+      "phase_name": "Arc Agent and Artifact",
+      "purpose": "Show how act-level planning (with must-hit beats and turning points) is produced via a chat-guided Arc Agent into arc.json, preserving the global vision while structuring plot progression.",
+      "slides_covered": [
+        10,
+        11
+      ],
+      "how_it_builds_on_prior": "Consumes premise.json to refine global intent into act-level dramatic questions and beats. This narrows the story from global premise to a sequencable scaffold."
+    },
+    {
+      "phase_name": "Sequence Agent and Artifact",
+      "purpose": "Explain the automated, no-chat Sequence Agent that writes sequence objectives, tones, key locations, and exit beats into sequence.json while balancing global context with immediate history.",
+      "slides_covered": [
+        12,
+        13
+      ],
+      "how_it_builds_on_prior": "Translates act beats (arc.json) into executable narrative units with clear goals and transitions. Demonstrates the first strong interplay of global (premise/arc) and local (prior sequences) context."
+    },
+    {
+      "phase_name": "Scene Agent and Artifact",
+      "purpose": "Detail the automated Scene Agent that renders sequences into producible scenes—sluglines and block-based action/dialogue—emitting scenes.json.",
+      "slides_covered": [
+        14,
+        15
+      ],
+      "how_it_builds_on_prior": "Consumes premise.json, arc.json, and sequence.json to realize the story moment-by-moment. Tightens local continuity by using earlier scenes in the current and previous sequences."
+    },
+    {
+      "phase_name": "Enhancement Agents: Quality Without Drift",
+      "purpose": "Introduce targeted refinement passes that elevate clarity, creativity, and pacing while preserving schemas and cross-stage coherence.",
+      "slides_covered": [
+        16
+      ],
+      "how_it_builds_on_prior": "Operates on existing artifacts as controlled, schema-respecting rewrites. Reinforces the JSON-as-contract principle and shows safe iteration loops."
+    },
+    {
+      "phase_name": "Generalizing the Architecture",
+      "purpose": "Abstract the four-level hierarchy to other document types (books, podcasts, songs, lectures, business plans) by swapping prompts and adjusting schemas.",
+      "slides_covered": [
+        17
+      ],
+      "how_it_builds_on_prior": "Elevates the solution from a screenplay-specific pipeline to a reusable pattern. Leverages the same staged handoffs and artifact contracts in new domains."
+    },
+    {
+      "phase_name": "Hands-On Build and Adaptation",
+      "purpose": "Guide participants through implementing Awesome-O end-to-end, adding enhancement passes, and adapting the pipeline to a non-screenplay document as an assignment.",
+      "slides_covered": [
+        18
+      ],
+      "how_it_builds_on_prior": "Applies the full theory-to-practice arc: build artifacts, verify coherence, iterate with enhancements, and demonstrate transfer to another format."
+    }
+  ],
+  "narrative_rules": [
+    "Continuously anchor sections to the thesis: staged, hierarchical agentic workflows with JSON contracts preserve global coherence better than one-shot prompting.",
+    "Maintain a single running example across artifacts (e.g., Shadow of the Dark World) to provide narrative continuity.",
+    "Use explicit signposting at each transition: recap what we just established, preview what gets built next, and state why it matters for coherence.",
+    "For every agent, narrate the same pattern: Inputs (global/local context) → Process (chat vs automated) → Output (named JSON file) → Next consumer.",
+    "Call out human-in-the-loop vs automated steps to clarify where creativity and control should be exercised.",
+    "When showing JSON, label fields as required/optional and name which downstream agent reads them; emphasize schema as a contract not to be broken.",
+    "Reinforce the global–local coherence thread: premise/arc provide global guardrails; sequences/scenes integrate immediate history for continuity.",
+    "End each artifact section with a handoff line: what this unlocks next and which fields are critical for that handoff.",
+    "Guard against narrative drift: periodically restate the dramatic question, stakes, and character wants; verify exit beats and transitions align.",
+    "Keep terminology consistent (premise.json, arc.json, sequence.json, scenes.json; beats, slugline, exit beat) and define terms on first use.",
+    "Reveal complexity gradually: move macro → micro (premise → arc → sequence → scene) and limit new concepts per slide.",
+    "Enhancement agents must produce schema-preserving diffs or full rewrites that validate against the same JSON schemas.",
+    "In the generalization segment, always map the four screenplay levels to the target domain’s analogs before showing prompts or schemas.",
+    "Tie learning objectives and deliverables back to concrete artifacts and checks (validation, beat coverage, transition clarity) before the coding session."
+  ]
+}

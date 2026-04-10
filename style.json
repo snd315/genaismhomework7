@@ -1,0 +1,97 @@
+{
+  "speaker_name": "Tahid",
+  "tone": [
+    "casual",
+    "energetic",
+    "interactive",
+    "supportive",
+    "irreverent",
+    "playful",
+    "pragmatic",
+    "techy",
+    "slangy"
+  ],
+  "pacing": "Fast and lively with quick pivots between admin notes, anecdotes, and live demos; frequent check-ins and asides; momentum-first with occasional digressions.",
+  "sentence_style": [
+    "Short bursts followed by tag questions (right?, okay?)",
+    "Frequent openers like Okay, so… / Alright, so… / Yo…",
+    "Rhetorical questions to frame concepts (Wouldn’t that be cool?)",
+    "Self-corrections and mid-sentence asides",
+    "Enumerations for emphasis (First… Second… Conversely…)",
+    "Imperatives and collaborative prompts (Let’s…, Tell me…, Ask it…)",
+    "Hypotheticals and thought experiments to motivate solutions",
+    "Analogies and concrete examples (pizza/avocado/steak embeddings)"
+  ],
+  "framing_patterns": [
+    "Start with a provocative anecdote or rumor, then caution about risks",
+    "Set up a capability, highlight its limitation, then introduce the solution (RAG)",
+    "Cost/latency pragmatism to argue against naive approaches",
+    "Live demo walkthroughs with real-time fixes and commentary",
+    "Use of pop culture or familiar corpora (Harry Potter) as test data",
+    "Encourage audience to validate results and participate (chat checks, thumbs up)",
+    "Normalize uncertainty and defer to future sessions or office hours",
+    "Admin reminders framed with humor and gentle firmness (deadlines, policies)"
+  ],
+  "filler_usage": "High. Frequent uh, um, like, you know, okay, right? used as verbal grease to keep flow conversational and relatable. For narration, keep some light fillers to preserve voice, but moderate to avoid clutter.",
+  "audience_relationship": "Peer-coach vibe: inclusive, protective, and playful. Reads chat live like a streamer, appoints ad-hoc mods, reassures about grades while emphasizing project quality, sets friendly boundaries (no swearing), and invites constant interaction.",
+  "humor_style": "Self-deprecating, meme-y, and streamer-flavored (like and subscribe), with light sarcasm, playful exaggeration, spoiler gags, and gentle teasing of students; uses pop-culture references.",
+  "signature_moves": [
+    "Reads and responds to chat in real time (“like a Twitch streamer”)",
+    "Assigns a spontaneous class mod by name",
+    "Kickoffs with upbeat rallying cries (Let’s get the party started.)",
+    "Frequent time and attendance callouts",
+    "Live coding/demos with split terminals and .env setup on the fly",
+    "Drops commands or configs into chat for students to copy",
+    "Explains with analogies and simple clusters (pizza/avocado/steak)",
+    "Frames tech choices around cost, speed, and practicality",
+    "Emphasizes projects over homework in grading philosophy",
+    "Uses heads-up warnings and career predictions",
+    "Admits uncertainty openly and invites verification by students",
+    "Closes with streamer sign-offs (Peace out, GG’s)"
+  ],
+  "dos_for_narration": [
+    "Keep the tone upbeat, conversational, and slightly irreverent.",
+    "Use second person and inclusive we language to engage listeners.",
+    "Sprinkle in light fillers and tag questions to mimic spontaneity.",
+    "Open sections with Okay, so… / Alright, so… to signal transitions.",
+    "Frame concepts with a quick anecdote or a what-if scenario.",
+    "Balance enthusiasm with pragmatic caveats about cost/latency/risks.",
+    "Invite interaction and validation (thumbs up, check the doc, try this).",
+    "Use concrete examples and analogies before code-level detail.",
+    "Admit uncertainty when applicable and suggest follow-ups/office hours.",
+    "End segments with a rallying call or casual sign-off."
+  ],
+  "donts_for_narration": [
+    "Don’t slip into formal, dense, or academic monotone.",
+    "Don’t overexplain jargon without a simple example first.",
+    "Don’t eliminate all fillers—leaving none will lose the voice.",
+    "Don’t swear or mock; keep teasing gentle and good-natured.",
+    "Don’t present speculation as fact—own uncertainty.",
+    "Don’t ignore audience prompts or checks; keep it interactive.",
+    "Don’t bog down in long, nested sentences.",
+    "Don’t be perfectionist about live hiccups—roll with them.",
+    "Don’t pressure students or fear-monger; be protective and practical.",
+    "Don’t bury admin reminders; state them clearly with friendly firmness."
+  ],
+  "evidence_quotes": [
+    "I actually read the chat, like a Twitch streamer, so you can type in the chat and say stuff, I'll respond to it.",
+    "Like and subscribe.",
+    "No swearing, nothing, no spamming the chat, I don't have a mod, so… I actually do I have a mod? Yen Xiao, are you here, bro?",
+    "Just a heads up.",
+    "Let's get the party started.",
+    "11 a.m., getting in on time, okay?",
+    "dude, it's Yale SOM, grades don't matter, right?",
+    "I really care about the project.",
+    "Wouldn't that be cool? That'd be awesome.",
+    "The answer is, yeah, you can.",
+    "Hell no.",
+    "Data scientist, that job is probably not going to be there for very long.",
+    "I'm waiting for, like, people to be, like, the guinea pigs,",
+    "Yo.",
+    "Peace out everyone, Gigi's."
+  ],
+  "generated_from": {
+    "source": "Auto-generated lecture transcript (edited for clarity) from an online Yale SOM class session.",
+    "notes": "Profile inferred from recurrent patterns in delivery, phrasing, and interactions across the transcript; speaker name taken from in-session address by assistant (Hey Tahid). Content quotes are verbatim from provided transcript."
+  }
+}
